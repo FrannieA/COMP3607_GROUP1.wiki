@@ -1,4 +1,3 @@
-# Test Summary
 |Test # | Test Name | Purpose | Expected Outcome | Status |
 |---|---|---|---|---|
 | 1 | testPlayerAddScore | Verify that adding score updates the player's total | Score increases with correct amount | Passed |
