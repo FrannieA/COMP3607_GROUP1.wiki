@@ -1,4 +1,5 @@
 [Introduction](https://github.com/FrannieA/COMP3607_GROUP1/wiki/Introduction)  
+[Design](https://github.com/FrannieA/COMP3607_GROUP1/wiki/Design)  
 [Class Diagram](https://github.com/FrannieA/COMP3607_GROUP1/wiki/Class-Diagram)   
 [Implementation](https://github.com/FrannieA/COMP3607_GROUP1/wiki/Implementation)  
 [Test Summary](https://github.com/FrannieA/COMP3607_GROUP1/wiki/Test-Summary)  
