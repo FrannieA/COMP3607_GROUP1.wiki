@@ -1,0 +1,1 @@
+[AI Usage Table](https://drive.google.com/file/d/1jyGv9V4x-V-2r6ie7SZlqzFcrku4vVr_/view?usp=sharing)
