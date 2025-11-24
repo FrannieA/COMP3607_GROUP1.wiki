@@ -4,4 +4,5 @@
 [Implementation](https://github.com/FrannieA/COMP3607_GROUP1/wiki/Implementation)  
 [Test Summary](https://github.com/FrannieA/COMP3607_GROUP1/wiki/Test-Summary)  
 [Demo Video](https://github.com/FrannieA/COMP3607_GROUP1/wiki/Demo-Video)  
-[Reflection Video](https://github.com/FrannieA/COMP3607_GROUP1/wiki/Reflection-Video)
+[Reflection Video](https://github.com/FrannieA/COMP3607_GROUP1/wiki/Reflection-Video)    
+[Progress Tracking of AI Usage](https://github.com/FrannieA/COMP3607_GROUP1/wiki/Progress-Tracking-of-AI-Usage)
